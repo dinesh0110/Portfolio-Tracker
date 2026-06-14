@@ -17,7 +17,7 @@ The goal of this project is to build an efficient and reliable portfolio tracker
 
 ---
 
-# 🧠 Approach to Solving the Task
+# Approach to Solving the Task
 
 ## Step 1: Understand the Input Data
 
@@ -114,7 +114,7 @@ A summary line displays the total portfolio value.
 
 ---
 
-# 🤖 Prompt Used to Design the Solution
+# Prompt Used to Design the Solution
 
 The implementation was designed using the following engineering-oriented prompt:
 
@@ -160,7 +160,7 @@ Provide:
         Clear comments explaining each section
         Example usage with a sample portfolio
 
-suggest me best optimizations approach
+suggest me best optimizations approach"
 
 
 ---
