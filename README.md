@@ -165,7 +165,7 @@ suggest me best optimizations approach"
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```text
 +-----------------------+
@@ -207,7 +207,7 @@ suggest me best optimizations approach"
 
 ---
 
-# ⚙️ How the Code Works
+# How the Code Works
 
 ## 1. Load Portfolio
 
@@ -236,7 +236,7 @@ The final report is displayed as a formatted console table with a total portfoli
 
 ---
 
-# 📊 Expected Output
+# Expected Output
 Output:
 
 ```text
@@ -261,7 +261,7 @@ Total Portfolio Value: ₹240,575.00
 
 ---
 
-# 📦 Project Structure
+# Project Structure
 
 ```text
 portfolio-tracker/
@@ -273,7 +273,7 @@ portfolio-tracker/
 
 ---
 
-# 📥 Installation
+# Installation
 
 Install dependencies:
 
@@ -283,7 +283,7 @@ pip install yfinance pandas tabulate
 
 ---
 
-# ▶️ Running the Project
+# Running the Project
 
 ```bash
 python portfolio_tracker.py
@@ -299,7 +299,7 @@ The script will:
 
 ---
 
-# 🛡️ Error Handling
+# Error Handling
 
 The application gracefully handles:
 
@@ -314,7 +314,7 @@ Meaningful error messages are displayed without crashing the application.
 
 ---
 
-# ⚡ Performance Considerations
+# Performance Considerations
 
 * File parsing: **O(n)**
 * Holdings aggregation: **O(n)**
@@ -324,7 +324,7 @@ Meaningful error messages are displayed without crashing the application.
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 | Component         | Technology         |
 | ----------------- | ------------------ |
@@ -337,7 +337,7 @@ Meaningful error messages are displayed without crashing the application.
 
 ---
 
-# ✅ Why This Approach Was Chosen
+# Why This Approach Was Chosen
 
 The combination of **Python + Pandas + yfinance + ThreadPoolExecutor + tabulate** was selected because it provides:
 
